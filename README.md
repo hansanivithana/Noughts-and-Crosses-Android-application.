@@ -31,3 +31,7 @@ Advanced AI: Extend the canComputerWin() method to evaluate all possible winning
 Strategic Play: Implement logic to prioritize high-value squares (like the center or corners) to make the computer more challenging.
 
 Move Optimization: Reorder game logic to prioritize the computer's own winning moves over blocking the player's moves.
+
+
+Technology Stack-----
+IDE: Android Studio , Language: Java ,UI Layout: XML (Extensible Markup Language) , Min Platform: Android API 30
