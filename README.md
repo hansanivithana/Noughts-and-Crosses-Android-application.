@@ -1,37 +1,59 @@
 # Noughts-and-Crosses-Android-application.
-A classic, lightweight "Noughts and Crosses" (Tic-Tac-Toe) game built for the Android platform. This project  Android Studio concepts and basic mobile game logic.
+A classic Noughts and Crosses game developed for the Android platform using Java and Android Studio. This project demonstrates Android application development concepts, event handling, and game logic implementation through a simple and interactive mobile game.
 
-Features ---
-Classic 3x3 Gameplay: A clean, responsive 3x3 grid interface built with nine interactive buttons.
-Single-Player Mode: Play against an automated computer opponent designed to identify and block your potential winning moves.
-Intelligent Game Logic:
+Features
+🎮 Classic Tic-Tac-Toe Gameplay
+Interactive 3×3 game board.
+Responsive user interface with nine clickable buttons.
+Easy-to-use gameplay suitable for all users.
+```````````
+🤖 Single-Player Mode
+Play against a computer-controlled opponent.
+The AI attempts to block potential winning moves made by the player.
+```````````
+🧠 Game Logic
+Automatic winner detection for:
+Rows
+Columns
+Diagonals
+Draw detection when all cells are filled without a winner.
+Real-time game status updates.
+```````````
+🔄 New Game Option
+Restart the game at any time using the New Game option available in the overflow menu.
+```````````
+🎨 User-Friendly Interface
+Built using Android's AppCompat components.
+Clean and lightweight design.
+Compatible with modern Android devices.
+How to Play
+Launch the application.
+Tap any empty square to place your O.
+The computer automatically responds by placing X.
+Continue playing until:
+You win,
+The computer wins, or
+The game ends in a draw.
+Use New Game from the menu to start a new match.
+Technology Stack
+Technology	Description
+IDE	Android Studio
+Programming Language	Java
+UI Design	XML
+Minimum SDK	Android API Level 30
+Project Objectives
+````````````
+This project was developed to gain practical experience in:
 
-Automatic detection of win conditions across rows, columns, and diagonals.
-
-Draw detection when the board is full with no winner.
-
-Menu Options: A "New Game" option located in the top-right overflow menu to reset the board at any time.
-
-Clean UI: Uses the AppCompat design for consistent visibility and performance across different Android versions.
-
-
-How to Play-----
-Start: The app will display the prompt: "Click a square to start."
-
-Your Turn: Tap any empty square to place your Nought (O).
-
-Computer Move: The computer will automatically place its Cross (X) immediately after your turn, attempting to block your path to victory.
-
-Reset: Tap the three dots (menu) in the top-right corner and select New Game to restart the match.
-
-
-Future Improvements
-Advanced AI: Extend the canComputerWin() method to evaluate all possible winning combinations for the program.
-
-Strategic Play: Implement logic to prioritize high-value squares (like the center or corners) to make the computer more challenging.
-
-Move Optimization: Reorder game logic to prioritize the computer's own winning moves over blocking the player's moves.
-
-
-Technology Stack-----
-IDE: Android Studio , Language: Java ,UI Layout: XML (Extensible Markup Language) , Min Platform: Android API 30
+Android application development
+User interface design with XML
+Event-driven programming
+Game state management
+Basic artificial intelligence logic
+Future Enhancements
+Improve AI decision-making with advanced move evaluation.
+Implement strategic gameplay by prioritizing center and corner positions.
+Add difficulty levels (Easy, Medium, Hard).
+Introduce score tracking and statistics.
+Support multiplayer mode.
+Enhance UI with animations and sound effects.
